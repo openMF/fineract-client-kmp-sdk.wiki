@@ -16,7 +16,7 @@ If you encounter data type errors while using the Fineract SDK, there's no need 
 ### Example:
 Let’s say you're getting an error related to a String type in a model but it should be an Integer. Here's how you can fix it:
 
-#### After Fix:
+#### Before Fix:
 
 ```kotlin
    data class UserModel(
